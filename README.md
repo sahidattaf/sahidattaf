@@ -1,11 +1,11 @@
 # Hi, I'm Sahid Jonathan Attaf 👋
 
-**AI systems architect and operator in Curaçao.** I build AI operating systems for real businesses: hospitality operations, governance-first AI agents, and owner dashboards that connect Notion, GitHub, Vercel, Supabase and messaging channels.
+**AI systems & automation builder in Curaçao.** I design and coordinate AI-assisted business systems: hospitality operations, human-reviewed AI workflows, and owner dashboards using tools such as Notion, GitHub, Vercel and Supabase.
 
 - 🧠 Founder of **GPT Innovation by Attaf**: AI solutions for Caribbean businesses, starting with hospitality operators
-- 🔥 Operator of **BOSSA Asado i Mar**: a live testbed for my Hospitality OS
+- 🔥 Operator of **BOSSA Asado i Mar**: a practical hospitality use case for my Hospitality OS work
 - 🌴 Building **Digital Kòrsou**: Papiamentu-first AI for education and jobs in Curaçao
-- 🛡️ How I work: evidence before claims, owner approval before anything goes live, and a rollback plan for every release
+- 🛡️ How I work: evidence before claims, human review and owner approval before production changes, with reversible releases where feasible
 
 ---
 
@@ -15,10 +15,10 @@
 |---|---|---|
 | [GPT Innovation OS](https://github.com/sahidattaf/gpt-innovation-os) | Operating system and website for my AI consultancy | Next.js · Vercel |
 | [Hospitality OS](https://github.com/sahidattaf/hospitality-os-plugin) | Reusable AI operating system and skills plugin for restaurants and hotels | Claude plugins · Python validation · GitHub Actions |
-| [HostOS](https://github.com/sahidattaf/hostos) | AI voice receptionist for restaurants: reservations, FAQs and human handoff | Vapi · Twilio · Vercel · Supabase |
+| [JobHunterGPT](https://github.com/sahidattaf/jobhunter-gpt) | Human-in-the-loop job-search and application-support workflow with fit scoring, résumé review and approval controls | Python · automated tests · GitHub |
 | [BOSSA Asado i Mar](https://github.com/sahidattaf/BOSSA-ASADO-I-MAR) | Restaurant website with WhatsApp-first ordering and an AI concierge | Next.js · Vercel · Supabase |
-| [Sahid AI Hub](https://github.com/sahidattaf/sahid-ai-hub) | Portfolio hub fed live from a Notion registry | Next.js · Notion API · Vercel |
-| [Digital Kòrsou](https://github.com/sahidattaf/digital-korsou-boske-ai) | Private Telegram AI pilot with five Papiamentu/English assistant roles | Cloudflare Workers · OpenAI API · Telegram |
+| [Sahid AI Hub](https://github.com/sahidattaf/sahid-ai-hub) | Public AI portfolio and curated project registry using approved project data, not live private Notion data | Next.js · TypeScript · Vercel |
+| [Digital Kòrsou](https://github.com/sahidattaf/digital-korsou-boske-ai) | Early-stage Papiamentu-first AI API pilot with five assistant roles; not yet a production chatbot | Cloudflare Workers · TypeScript · optional OpenAI API |
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## 🌍 Languages
 
-Papiamentu · English · Dutch
+Papiamentu (fluent) · English (conversational) · Dutch (not fluent)
 
 ---
 
